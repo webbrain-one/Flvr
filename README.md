@@ -2,6 +2,7 @@
 
 Flvr is a native macOS menu bar application designed for the Hack Club community to stay updated with Flavortown (flavortown.hackclub.com). It provides a real-time view of projects, store items, and user rankings directly from your menu bar.
 
+[![preview](https://cdn.hackclub.com/019cc066-9ed9-70d2-99f0-3a09d8d5f046/img_1102.jpg)](https://github.com/alexlam0206/flvr)
 ## Features
 
 - **Menu Bar Only**: Lives in your system tray, keeping your Dock clean.
